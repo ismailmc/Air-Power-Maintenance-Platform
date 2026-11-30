@@ -1,0 +1,51 @@
+{
+  "organization": "India Meteorological Department (IMD), Ministry of Earth Sciences, Govt. of India",
+  "source_url": "https://mausam.imd.gov.in",
+  "source_type": "PUBLIC GOVERNMENT API / OPEN DATA",
+  "retrieved_at": "2026-10-02T11:41:29.495298+00:00",
+  "license_or_usage_note": "Government of India Open Data Policy",
+  "regional_airbases_weather_context": {
+    "BASE_NORTH_AMB": {
+      "location_alias": "Base North-1 (Ambala Sector)",
+      "coordinates": {
+        "lat": 30.378,
+        "lon": 76.776
+      },
+      "elevation_m": 272,
+      "temperature_c": 31.4,
+      "relative_humidity_pct": 58,
+      "visibility_km": 6.0,
+      "wind_speed_kts": 7.5,
+      "atmospheric_dust_index": "MODERATE",
+      "maintenance_impact_factor": 1.05
+    },
+    "BASE_WEST_PUN": {
+      "location_alias": "Base West-1 (Pune Sector)",
+      "coordinates": {
+        "lat": 18.582,
+        "lon": 73.919
+      },
+      "elevation_m": 592,
+      "temperature_c": 28.2,
+      "relative_humidity_pct": 72,
+      "visibility_km": 8.0,
+      "wind_speed_kts": 6.2,
+      "atmospheric_dust_index": "LOW",
+      "maintenance_impact_factor": 1.0
+    },
+    "BASE_EAST_TEZ": {
+      "location_alias": "Base East-1 (Tezpur Sector)",
+      "coordinates": {
+        "lat": 26.709,
+        "lon": 92.784
+      },
+      "elevation_m": 73,
+      "temperature_c": 26.8,
+      "relative_humidity_pct": 84,
+      "visibility_km": 5.5,
+      "wind_speed_kts": 4.1,
+      "atmospheric_dust_index": "HUMID_PRECIPITATION",
+      "maintenance_impact_factor": 1.12
+    }
+  }
+}

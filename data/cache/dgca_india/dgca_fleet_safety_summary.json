@@ -1,0 +1,24 @@
+{
+  "organization": "Directorate General of Civil Aviation (DGCA), Ministry of Civil Aviation, Govt. of India",
+  "source_url": "https://www.dgca.gov.in/digigov-portal/?page=4052/4051/servicename",
+  "source_type": "PUBLIC GOVERNMENT DATA",
+  "publication": "DGCA Handbook of Civil Aviation Statistics (Annual)",
+  "reporting_period": "2023-2024 / 2024-2025",
+  "retrieved_at": "2026-10-02T11:41:29.494900+00:00",
+  "license_or_usage_note": "National Data Sharing and Accessibility Policy (NDSAP) / Open Access Govt Data",
+  "fleet_statistics": {
+    "total_registered_civil_aircraft": 825,
+    "scheduled_airline_fleet": 712,
+    "non_scheduled_and_general_aviation": 113,
+    "average_daily_departures": 3240,
+    "annual_flight_hours": 1420500,
+    "maintenance_incident_rate_per_10k_hrs": 0.184
+  },
+  "subsystem_defect_distribution_pct": {
+    "propulsion_and_powerplant": 34.2,
+    "avionics_and_instruments": 22.8,
+    "hydraulics_and_flight_controls": 18.5,
+    "landing_gear_and_brakes": 14.1,
+    "electrical_and_auxiliary": 10.4
+  }
+}
